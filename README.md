@@ -42,6 +42,7 @@ Versions    https://github.com/ScoopInstaller/Versions         2026/6/28 22:19:1
 | [game-cheats-manager](https://github.com/dyang886/Game-Cheats-Manager) | Game Cheats Manager (GCM). An open-source, multiple-source dashboard for single-player game trainers. |
 | [gohttpserver](https://github.com/codeskyblue/gohttpserver) | The best HTTP Static File Server, write with golang+vue |
 | [hex](https://github.com/anomalyco/hex) | Local voice dictation for Windows, macOS and Linux. |
+| [honor-pc-helper](https://github.com/Wintego/Honor-PC-Helper) | Tray app for HONOR MagicBook hardware: charge limit, keyboard backlight, performance mode, touchpad gestures and driver updates |
 | [HotCornersWin](https://github.com/flexits/HotCornersWin) | macOS "hot corners" feature for Windows |
 | [logseq-og-fork](https://github.com/bgzo/logseq-og) | A privacy-first platform for knowledge sharing and management. (Fork build of Logseq OG) |
 | [logseq-og](https://github.com/logseq/og) | A privacy-first platform for knowledge sharing and management |
@@ -57,6 +58,13 @@ Some softwares bring a native update checker, which not compatible with Scoop's 
 
 1. https://chat.xiaoheihe.cn/
 2. https://www.google.com/chrome/
+3. [Spark Desktop](https://sparkmailapp.com/) — Electron email client with a built-in auto-updater. Updates are enabled by default, and the Windows build exposes no in-app switch to disable them (Homebrew also marks it `auto_updates: true`), so it is excluded from Scoop management. Install it with winget:
+
+    ```powershell
+    winget install --id Readdle.Spark -e
+    ```
+
+    Alternatively, install it from the [Microsoft Store](https://apps.microsoft.com/detail/xpfcs9qjbkthvz) or the [official download page](https://sparkmailapp.com/download).
 
 Scoop cannot offer Homebrew's hands-off auto-update model. It only trusts the version recorded in the manifest, so an app that upgrades itself in place (built-in updater or silent background update) desynchronizes the installation and can break `scoop update`, `scoop checkup`, or uninstall. Apps that update automatically are therefore generally not recommended for Scoop management and are excluded from this bucket; upgrade Scoop-managed apps through `scoop update`, never through the app's own updater.
 
