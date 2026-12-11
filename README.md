@@ -36,10 +36,12 @@ Versions    https://github.com/ScoopInstaller/Versions         2026/6/28 22:19:1
 | Names | Description |
 | ----- | ----------- |
 | [alice-tools](https://github.com/nunuhara/alice-tools) | Tools for extracting/editing files from AliceSoft games. |
+| [batteryhub](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) | Battery levels of your wireless mouse, headset, keyboard and controller on the Windows taskbar |
 | [easydict-win32](https://github.com/xiaocang/easydict_win32) | Easy to look up words or translate text. Windows port of tisfeng/Easydict. |
 | [ExplorerTabUtility](https://github.com/w4po/ExplorerTabUtility) | 🚀 Supercharge Windows 11's File Explorer: Auto-convert windows to tabs, duplicate tabs, reopen closed ones, and more! |
 | [font-noble-scarlet](https://github.com/bgzo-sandbox/noble-scarlet/) | Backup for windows fonts: Noble Scarlet \| Windows 字体备份：堕朱砂 |
 | [game-cheats-manager](https://github.com/dyang886/Game-Cheats-Manager) | Game Cheats Manager (GCM). An open-source, multiple-source dashboard for single-player game trainers. |
+| [githalo](https://github.com/chobitsX/githalo) | Fast native desktop Git client built with Rust and GPUI, with a multi-repo sync dashboard and instant large-file diffs |
 | [gohttpserver](https://github.com/codeskyblue/gohttpserver) | The best HTTP Static File Server, write with golang+vue |
 | [hex](https://github.com/anomalyco/hex) | Local voice dictation for Windows, macOS and Linux. |
 | [honor-pc-helper](https://github.com/Wintego/Honor-PC-Helper) | Tray app for HONOR MagicBook hardware: charge limit, keyboard backlight, performance mode, touchpad gestures and driver updates |
@@ -49,6 +51,7 @@ Versions    https://github.com/ScoopInstaller/Versions         2026/6/28 22:19:1
 | [nekodrop](https://github.com/zheznanohana/nekodrop) | Native AirDrop on Windows using the built-in Wi-Fi card, plus Android/Xiaomi/Quick Share/Huawei Share/LocalSend file sharing |
 | [noctty](https://github.com/amanthanvi/noctty) | A fast, native terminal for Windows. Formerly winghostty. 👻 |
 | [opencode-rune](https://github.com/anomalyco/opencode-rune) | OpenCode (Rune) desktop client, a fast Rust rewrite of OpenCode Desktop. |
+| [opentaskbar](https://github.com/alztrk/opentaskbar) | Customizable Windows desktop dock with widgets, a Dynamic Island and an optional taskbar replacement |
 | [optimizerDuck](https://optimizerduck.app/) | Free, open-source Windows optimization tool for performance, privacy, and simplicity. |
 | [PearUI](https://github.com/guruswarupa/PearUI) | The best of Mac, Linux and Windows, on your Windows PC. |
 | [stage-manager-for-windows](https://github.com/e1roy/stage-manager-for-windows) | macOS-style Stage Manager for Windows 10/11: keep the current app on stage and group the rest into a sidebar, one per monitor. |
