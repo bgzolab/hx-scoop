@@ -1,0 +1,33 @@
+{
+    "version": "2.9.0",
+    "description": "Native AirDrop on Windows using the built-in Wi-Fi card, plus Android/Xiaomi/Quick Share/Huawei Share/LocalSend file sharing",
+    "homepage": "https://github.com/zheznanohana/nekodrop",
+    "license": "GPL-2.0",
+    "notes": "Disable the in-app update check in Settings > About & Updates; use `scoop update nekodrop` instead. Install needs admin rights and takes over the Wi-Fi adapter (service, driver, TAP adapter), so create a Windows restore point first.",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/zheznanohana/nekodrop/releases/download/v2.9.0/nekodrop-2.9.0-setup.exe",
+            "hash": "9f3b5b3ba93ff24f232019d45c064d5e0405ae23808bac9bf46749acfc1d895f"
+        }
+    },
+    "bin": "nekodrop.exe",
+    "installer": {
+        "script": [
+            "Invoke-ExternalCommand \"$dir\\$fname\" -ArgumentList @('/VERYSILENT', '/SP-', '/SUPPRESSMSGBOXES', '/NORESTART', \"/DIR=$dir\") -RunAs | Out-Null",
+            "Remove-Item \"$dir\\$fname\""
+        ]
+    },
+    "uninstaller": {
+        "script": "Invoke-ExternalCommand \"$dir\\unins000.exe\" -ArgumentList @('/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART') -RunAs | Out-Null"
+    },
+    "checkver": {
+        "github": "https://github.com/zheznanohana/nekodrop"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/zheznanohana/nekodrop/releases/download/v$version/nekodrop-$version-setup.exe"
+            }
+        }
+    }
+}

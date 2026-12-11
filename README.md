@@ -46,6 +46,7 @@ Versions    https://github.com/ScoopInstaller/Versions         2026/6/28 22:19:1
 | [HotCornersWin](https://github.com/flexits/HotCornersWin) | macOS "hot corners" feature for Windows |
 | [logseq-og-fork](https://github.com/bgzo/logseq-og) | A privacy-first platform for knowledge sharing and management. (Fork build of Logseq OG) |
 | [logseq-og](https://github.com/logseq/og) | A privacy-first platform for knowledge sharing and management |
+| [nekodrop](https://github.com/zheznanohana/nekodrop) | Native AirDrop on Windows using the built-in Wi-Fi card, plus Android/Xiaomi/Quick Share/Huawei Share/LocalSend file sharing |
 | [noctty](https://github.com/amanthanvi/noctty) | A fast, native terminal for Windows. Formerly winghostty. 👻 |
 | [optimizerDuck](https://optimizerduck.app/) | Free, open-source Windows optimization tool for performance, privacy, and simplicity. |
 | [PearUI](https://github.com/guruswarupa/PearUI) | The best of Mac, Linux and Windows, on your Windows PC. |
