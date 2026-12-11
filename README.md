@@ -48,6 +48,7 @@ Versions    https://github.com/ScoopInstaller/Versions         2026/6/28 22:19:1
 | [logseq-og](https://github.com/logseq/og) | A privacy-first platform for knowledge sharing and management |
 | [nekodrop](https://github.com/zheznanohana/nekodrop) | Native AirDrop on Windows using the built-in Wi-Fi card, plus Android/Xiaomi/Quick Share/Huawei Share/LocalSend file sharing |
 | [noctty](https://github.com/amanthanvi/noctty) | A fast, native terminal for Windows. Formerly winghostty. 👻 |
+| [opencode-rune](https://github.com/anomalyco/opencode-rune) | OpenCode (Rune) desktop client, a fast Rust rewrite of OpenCode Desktop. |
 | [optimizerDuck](https://optimizerduck.app/) | Free, open-source Windows optimization tool for performance, privacy, and simplicity. |
 | [PearUI](https://github.com/guruswarupa/PearUI) | The best of Mac, Linux and Windows, on your Windows PC. |
 | [stage-manager-for-windows](https://github.com/e1roy/stage-manager-for-windows) | macOS-style Stage Manager for Windows 10/11: keep the current app on stage and group the rest into a sidebar, one per monitor. |

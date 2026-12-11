@@ -1,0 +1,40 @@
+{
+    "version": "0.0.0-dev-589",
+    "description": "OpenCode (Rune) desktop client, a fast Rust rewrite of OpenCode Desktop.",
+    "homepage": "https://github.com/anomalyco/opencode-rune",
+    "license": "MIT",
+    "notes": "Standalone build: update with Scoop.",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/anomalyco/opencode-rune/releases/download/v0.0.0-dev-589/OpenCode-Rune-0.0.0-dev-589-windows-x64.zip",
+            "hash": "ad2f9b3b359a828ba3ac6e7d49dc7c12efcef955b85801d180c7866e8e34073f"
+        },
+        "arm64": {
+            "url": "https://github.com/anomalyco/opencode-rune/releases/download/v0.0.0-dev-589/OpenCode-Rune-0.0.0-dev-589-windows-arm64.zip",
+            "hash": "3d2ed8d5c5f9fcc4b546570246968db32a89db80969a8b1fd29167693bbf79fb"
+        }
+    },
+    "bin": "opencode-desktop.exe",
+    "shortcuts": [
+        [
+            "opencode-desktop.exe",
+            "OpenCode (Rune)",
+            "app"
+        ]
+    ],
+    "checkver": {
+        "url": "https://api.github.com/repos/anomalyco/opencode-rune/releases/latest",
+        "jp": "$.tag_name",
+        "regex": "v(.+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/anomalyco/opencode-rune/releases/download/v$version/OpenCode-Rune-$version-windows-x64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/anomalyco/opencode-rune/releases/download/v$version/OpenCode-Rune-$version-windows-arm64.zip"
+            }
+        }
+    }
+}
