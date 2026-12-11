@@ -6,6 +6,7 @@ Scoop's local `hx` bucket is a separate clone (`~/scoop/buckets/hx`); changes he
 
 ## Manifest rules
 
+- Manifest filenames (and the Scoop app names they define) are lowercase kebab-case: all lowercase, words joined by `-`. No uppercase letters, underscores or spaces — e.g. `honor-pc-helper`, `game-cheats-manager`, not `HotCornersWin` or `optimizerDuck`.
 - Every manifest carries `checkver` + `autoupdate`: Excavator (every 4 h) bumps them and commits `*: Update to version X`. Don't hand-bump existing versions; `.\bin\missing-checkver.ps1` lists manifests without checkver.
 - `checkver.github` reads `releases/latest` — drafts and prereleases are ignored.
 - When the release ships `SHA256SUMS.txt`, prefer `"hash": { "url": "$baseurl/SHA256SUMS.txt" }` (Scoop parses `<hash>  <filename>` lines for the downloaded basename).
