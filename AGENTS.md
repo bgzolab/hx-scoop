@@ -20,7 +20,7 @@ Scoop's local `hx` bucket is a separate clone (`~/scoop/buckets/hx`); changes he
 - `.\bin\checkhashes.ps1 <name>` — real download + hash verification; installers can be 200 MB+, so name-filter.
 - `.\bin\checkver.ps1 <name>` — version that checkver currently detects.
 - `.\bin\update-readme.ps1` — regenerates the `## Scope` table (rows sorted by manifest file name); never hand-edit that table. Run with **pwsh (PS7)**: Windows PowerShell 5.1 `Set-Content` writes ANSI and corrupts the CJK/emoji in README. If forgotten, the Update README Scope workflow commits it after push.
-- Smoke test without pushing: `scoop install .\bucket\<name>.json`.
+- Smoke test without pushing: `scoop install .\bucket\<name>.json`. That records the manifest path as the app's Source; after pushing, switch it to the bucket source with `scoop uninstall <name>` + `scoop install hx/<name>` (stop the app first — uninstall aborts on a running process). App data outside the install dir (e.g. `%APPDATA%`) is not touched.
 
 ## Tests and CI
 
