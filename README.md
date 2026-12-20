@@ -55,6 +55,7 @@ Versions    https://github.com/ScoopInstaller/Versions         2026/6/28 22:19:1
 | [opentaskbar](https://github.com/alztrk/opentaskbar) | Customizable Windows desktop dock with widgets, a Dynamic Island and an optional taskbar replacement |
 | [optimizerDuck](https://optimizerduck.app/) | Free, open-source Windows optimization tool for performance, privacy, and simplicity. |
 | [PearUI](https://github.com/guruswarupa/PearUI) | The best of Mac, Linux and Windows, on your Windows PC. |
+| [sharex-canary](https://github.com/ShareX/ShareX-Canary) | Screen capture, file sharing and productivity tool (canary build) |
 | [stage-manager-for-windows](https://github.com/e1roy/stage-manager-for-windows) | macOS-style Stage Manager for Windows 10/11: keep the current app on stage and group the rest into a sidebar, one per monitor. |
 | [steamcloudfilemanager](https://github.com/Fldicoahkiin/SteamCloudFileManager) | Cross-platform GUI for Steam Cloud. Visualizes remote storage as a file tree with download, upload, and delete capabilities. |
 | [uberwolf](https://github.com/Sinflower/UberWolf) | GUI-based Wolf RPG decrypter with support for Wolf RPG Pro. |
