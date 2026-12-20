@@ -60,7 +60,7 @@ Versions    https://github.com/ScoopInstaller/Versions         2026/6/28 22:19:1
 
 ## Notes
 
-Some softwares bring a native update checker, which not compatible with Scoop's update mechanism. So those should not be include in this bucket:
+Some softwares are not compatible with Scoop's install or update mechanism. So those should not be included in this bucket:
 
 1. https://chat.xiaoheihe.cn/
 2. https://www.google.com/chrome/
@@ -71,6 +71,7 @@ Some softwares bring a native update checker, which not compatible with Scoop's 
     ```
 
     Alternatively, install it from the [Microsoft Store](https://apps.microsoft.com/detail/xpfcs9qjbkthvz) or the [official download page](https://sparkmailapp.com/download).
+4. [网易爆米花](https://bmh.163.com/) — Windows downloads use signed URLs: the `key2` parameter expires about 12 hours after the link is generated, and unsigned URLs return HTTP 403. The official version API (`api.filmly.netease.com/w/v1/version`) also lags behind the website and returns unsigned URLs that are rejected; the app is not in winget either. A fixed manifest URL would break within half a day, so it cannot be managed by Scoop. Install manually from the [official Windows page](https://bmh.163.com/windows/).
 
 Scoop cannot offer Homebrew's hands-off auto-update model. It only trusts the version recorded in the manifest, so an app that upgrades itself in place (built-in updater or silent background update) desynchronizes the installation and can break `scoop update`, `scoop checkup`, or uninstall. Apps that update automatically are therefore generally not recommended for Scoop management and are excluded from this bucket; upgrade Scoop-managed apps through `scoop update`, never through the app's own updater.
 
