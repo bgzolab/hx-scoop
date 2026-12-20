@@ -35,6 +35,7 @@ Versions    https://github.com/ScoopInstaller/Versions         2026/6/28 22:19:1
 
 | Names | Description |
 | ----- | ----------- |
+| [adar](https://github.com/mikelgarciaurbina/adar) | Free, open-source Git GUI with visual commit graph, pull request reviews, Git worktrees and built-in terminals |
 | [alice-tools](https://github.com/nunuhara/alice-tools) | Tools for extracting/editing files from AliceSoft games. |
 | [batteryhub](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) | Battery levels of your wireless mouse, headset, keyboard and controller on the Windows taskbar |
 | [easydict-win32](https://github.com/xiaocang/easydict_win32) | Easy to look up words or translate text. Windows port of tisfeng/Easydict. |
